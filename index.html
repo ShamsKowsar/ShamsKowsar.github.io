@@ -8,8 +8,8 @@
 <meta property="og:title" content="Kowsar Shams | Neuroscience Researcher">
 <meta property="og:description" content="Biological and artificial neural networks: closed-loop electrophysiology, neural coding and generative models at the University of Tehran.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#F3F1F8">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kowsar Shams","jobTitle":"Neuroscience researcher","affiliation":{"@type":"CollegeOrUniversity","name":"University of Tehran"},"knowsAbout":["Systems neuroscience","Computational neuroscience","Neural coding","Generative models","Brain-computer interfaces"]}</script>
+<meta name="theme-color" content="#F4F8FB">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kowsar Shams","jobTitle":"Neuroscience researcher","url":"https://shamskowsar.github.io/","email":"mailto:shams.kowsar@gmail.com","sameAs":["https://www.linkedin.com/in/kowsar-shams-125404188/"],"affiliation":{"@type":"CollegeOrUniversity","name":"University of Tehran"},"knowsAbout":["Systems neuroscience","Computational neuroscience","Neural coding","Generative models","Brain-computer interfaces"]}</script>
 <script>
 /* enable motion styles only when JS runs; fail-safe so content never stays hidden */
 document.documentElement.classList.add('js');
@@ -23,19 +23,19 @@ setTimeout(function(){document.documentElement.classList.add('ready')},2200);
    Type:  Bricolage = headings, labels, UI.  Newsreader = reading text.
    Roles: h2 section title · h3 item title (20px) · .lead intro (serif) · body 17px · .meta teal label · .sub grey line
    Shape: one radius (18px), one border (1px line), one hover (title turns pink and nudges right; cards lift)
-   Color: ink + paper, pink = action/emphasis, teal = labels                                                  */
+   Color: navy ink + cool paper, ocean teal = action/emphasis, amber = labels (matches the CV)               */
 :root{
-  --paper:#F3F1F8; --ink:#1B1744; --muted:#5C587F; --line:#D9D5EA;
-  --spike:#D6246E; --alt:#0A7070; --card:#FFFFFF;
+  --paper:#F4F8FB; --ink:#10233D; --muted:#53657A; --line:#D5E0EA;
+  --spike:#0B7A9E; --alt:#B4540A; --card:#FFFFFF; --on:#FFFFFF;
   --r:18px; --ease:cubic-bezier(.22,1,.36,1);
 }
 @media (prefers-color-scheme:dark){
-  :root{--paper:#12102B; --ink:#EEEBFA; --muted:#A29DC8; --line:#2C2858; --spike:#FF4F93; --alt:#3FD0C9; --card:#1A1740}
+  :root{--paper:#0B1A2C; --ink:#EAF2F9; --muted:#9FB2C6; --line:#1F3750; --spike:#4CC3E6; --alt:#FFB86B; --card:#112338; --on:#08202E}
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.65 'Newsreader',Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-::selection{background:var(--spike);color:#fff}
+::selection{background:var(--spike);color:var(--on)}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:3px solid var(--spike);outline-offset:3px;border-radius:4px}
 .wrap{max-width:980px;margin:0 auto;padding:0 28px}
@@ -66,7 +66,7 @@ nav .brand{flex:none}
 .ind{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--spike);border-radius:3px 3px 0 0;opacity:0;transition:transform .55s var(--ease),width .55s var(--ease),opacity .35s}
 
 /* hero with neural raster */
-.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 85% 0%,color-mix(in srgb,var(--spike) 10%,transparent),transparent 70%)}
 #raster{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
 html.js #raster{opacity:0;transition:opacity 1.8s ease .3s}
 html.ready #raster{opacity:1}
@@ -87,7 +87,7 @@ html.ready .hx{opacity:1;transform:none}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:700;font-size:15px;border:2px solid var(--ink);color:var(--ink);transition:transform .4s var(--ease),background-color .3s,border-color .3s,color .3s,box-shadow .4s var(--ease)}
 .btn.fill{background:var(--ink);color:var(--paper)}
-.btn:hover{border-color:var(--spike);background:var(--spike);color:#fff;transform:translateY(-3px);box-shadow:0 10px 24px -10px var(--spike)}
+.btn:hover{border-color:var(--spike);background:var(--spike);color:var(--on);transform:translateY(-3px);box-shadow:0 10px 24px -10px var(--spike)}
 .btn:active{transform:translateY(0) scale(.98);box-shadow:none}
 .btn .arr{display:inline-block;transition:transform .4s var(--ease)}
 .btn:hover .arr{transform:translateY(3px)}
@@ -126,7 +126,7 @@ html.js .rv.in{opacity:1;transform:none}
 .stats .card{padding:22px 20px}
 .stat .num{display:block;font-size:clamp(26px,3.7vw,38px);white-space:nowrap;font-weight:800;letter-spacing:-.03em;line-height:1.05}
 .stat .lab{display:block;margin-top:8px;font-size:14px;line-height:1.4;color:var(--muted)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px}
 .facts h3{font-size:13px;color:var(--alt);margin:0 0 6px;letter-spacing:.02em}
 .facts p{font-size:17px;line-height:1.55}
 
@@ -188,7 +188,7 @@ html.js .tl.in .tl-fill{transform:scaleY(1)}
 .mail .arr{display:inline-block;transition:transform .5s var(--ease)}
 .mail:hover .arr{transform:translate(5px,-5px)}
 .social{margin:20px 0 0;font-size:16px}
-footer{padding:0 0 64px;color:var(--muted);font-size:14px}
+footer{padding:8px 0 64px;color:var(--muted);font-size:14px;text-align:center}
 
 /* back to top */
 .top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:color-mix(in srgb,var(--paper) 85%,transparent);backdrop-filter:blur(8px);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .45s,transform .55s var(--ease),border-color .3s,color .3s;z-index:9}
@@ -270,14 +270,17 @@ footer{padding:0 0 64px;color:var(--muted);font-size:14px}
     <p class="body rv">I work in the Brain Computing Lab with Prof. M.-R. A. Dehaqani, and I compare what I see in brains with what emerges in artificial networks, using each to inform the other.</p>
     <div class="grid stats rv" id="stats">
       <div class="card stat"><span class="num" data-to="3.73" data-dec="2">3.73</span><span class="lab">M.Sc. GPA out of 4, University of Tehran</span></div>
-      <div class="card stat"><span class="num" data-to="0.2" data-dec="1" data-pre="Top " data-suf="%">Top 0.2%</span><span class="lab">National M.Sc. entrance exam, rank 16</span></div>
+      <div class="card stat"><span class="num" data-to="0.11" data-dec="2" data-pre="Top " data-suf="%">Top 0.11%</span><span class="lab">National M.Sc. entrance exam, rank 16 of ~14,300 (Computer Engineering)</span></div>
       <div class="card stat"><span class="num" data-to="3" data-dec="0">3</span><span class="lab">Current research positions across two institutes</span></div>
       <div class="card stat"><span class="num" data-to="9" data-dec="0">9</span><span class="lab">Teaching and mentoring roles</span></div>
     </div>
     <div class="facts" data-stagger>
-      <div class="rv"><h3>Education</h3><p>M.Sc. AI and Robotics, University of Tehran<br>B.Sc. Computer Engineering, University of Shiraz</p></div>
+      <div class="rv"><h3>Education</h3><p>M.Sc. AI and Robotics, University of Tehran (2023 – now), GPA 3.73/4<br>B.Sc. Computer Engineering, University of Shiraz (2018 – 2023), 17.89/20 vs. faculty average 15.19</p></div>
       <div class="rv"><h3>Methods</h3><p>MEA and monkey electrophysiology, spike sorting, population decoding, GLMs, generative models. Python, PyTorch, MATLAB.</p></div>
-      <div class="rv"><h3>Training</h3><p>Neuromatch Computational Neuroscience; non-invasive brain stimulation workshop; Good Laboratory Practice for animal research.</p></div>
+      <div class="rv"><h3>Training</h3><p>Neuromatch Computational Neuroscience (2024); non-invasive brain stimulation workshop, National Brain Mapping Lab (2023); Good Laboratory Practice for animal research, Royan Institute (2026).</p></div>
+      <div class="rv"><h3>Honors</h3><p>Rank 16 of ~14,300 in the national M.Sc. entrance exam (Computer Engineering, 2023). Rank 224 of ~144,400 in the B.Sc. exam (Mathematics &amp; Physics, 2018), top 0.16%. Member of NODET (exceptional talents) in high school.</p></div>
+      <div class="rv"><h3>Programming</h3><p>Advanced: Python, Java, JavaScript. Intermediate: C, R, MATLAB. PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, Git, Docker, Kubernetes.</p></div>
+      <div class="rv"><h3>Languages</h3><p>Persian (native)<br>English (B2, CEFR)</p></div>
     </div>
   </div>
 </section>
@@ -393,14 +396,13 @@ footer{padding:0 0 64px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <h2 class="rv">Contact</h2>
     <p class="lead rv">I’m looking for <span class="hl">PhD positions</span> in computational and systems neuroscience. I’d love to hear from you.</p>
-    <!-- TODO: replace with your real email and LinkedIn URL -->
-    <p class="rv" style="--d:.1s"><a class="mail u" href="mailto:you@example.com">you@example.com <span class="arr" aria-hidden="true">↗</span></a></p>
-    <p class="social rv" style="--d:.2s"><a class="u" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> · <a class="u" href="https://www.researchgate.net/publication/405295981_Beyond_the_Visual_Ventral_Pathway_The_Contribution_of_Prefrontal_Cortex_to_Visual_Processing" target="_blank" rel="noopener">ResearchGate</a></p>
+    <p class="rv" style="--d:.1s"><a class="mail u" href="mailto:shams.kowsar@gmail.com">shams.kowsar@gmail.com <span class="arr" aria-hidden="true">↗</span></a></p>
+    <p class="social rv" style="--d:.2s"><a class="u" href="https://www.linkedin.com/in/kowsar-shams-125404188/" target="_blank" rel="noopener">LinkedIn</a> · <a class="u" href="https://www.researchgate.net/publication/405295981_Beyond_the_Visual_Ventral_Pathway_The_Contribution_of_Prefrontal_Cortex_to_Visual_Processing" target="_blank" rel="noopener">ResearchGate</a></p>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">© 2026 Kowsar Shams</div></footer>
+<footer><div class="wrap"><p>Made with 🤍 and hope 🌱! · © 2026 Kowsar Shams</p></div></footer>
 
 <button class="top" id="topBtn" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
